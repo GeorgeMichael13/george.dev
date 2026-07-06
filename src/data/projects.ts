@@ -39,7 +39,7 @@ export const projects: Project[] = [
       'A Fintech platform with Athentication, Saas Dashboard, and detailed info per user— built with React and component-scoped SCSS.',
     image: '/lendsqr.png',
     stack: ['React', 'CSS Modules'],
-    live: 'https://github.com/GeorgeMichael13/lendsqr_as',
+    live: 'https://georgemichael13-lendsqr-fe-test.netlify.app/',
     code: [
       { label: 'GitHub', url: 'https://github.com/GeorgeMichael13/lendsqr_as' },
     ],
